@@ -8,4 +8,4 @@ google-auth-oauthlib==1.2.0
 pytest==9.0.3
 pip-audit==2.10.1
 bandit==1.9.4
-cyclonedx-bom==9.0.0
+cyclonedx-bom==9.0.2
